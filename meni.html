@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <link rel="icon" type="image/png" href="PizzaHot.webp">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO META TAGS -->
+    <meta name="description" content="Pizza Hot 7 – najbolja pica u Zemunu! Brza dostava, sveže sastojke, veliki izbor pica, sendviča i specijaliteta. Najbolja pica u kraju!" />
+    <meta name="keywords" content="pizza hot, pizza hot 7, pica zemun, najbolja pica zemun, dostava pice zemun, pizzeria zemun, pizza delivery zemun, pica dostava" />
+    <meta name="author" content="Pizza Hot 7" />
+
+    <title>Meni – Pizza Hot 7</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* --- KONTENJER MENIJA --- */
+        .meni-container {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+            background-color: rgba(0,0,0,0.75);
+            border-radius: 20px;
+            color: #fff;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .meni-container h1, .meni-container h2 {
+            text-align: center;
+            color: #ff3c3c;
+            font-size: 2.3em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px #003300;
+        }
+
+        .meni-section {
+            margin-bottom: 35px;
+            border-top: 3px solid #1dbb00;
+            padding-top: 20px;
+        }
+
+        .meni-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(0,0,0,0.4);
+            padding: 12px 18px;
+            margin-bottom: 15px;
+            border-radius: 12px;
+            border-left: 5px solid #ff3c3c;
+        }
+
+        .meni-left {
+            max-width: 75%;
+        }
+
+        .meni-item h3 {
+            font-size: 1.4em;
+            color: #1dbb00;
+            margin: 0;
+        }
+
+        .meni-item p {
+            margin: 3px 0 0 0;
+            color: #ffffffcc;
+            font-size: 0.95em;
+        }
+
+        .cena {
+            font-size: 1.4em;
+            font-weight: bold;
+            color: #ff3c3c;
+            white-space: nowrap;
+            text-shadow: 1px 1px #003300;
+        }
+
+        /* --- MOBILNI RESPONSIVE --- */
+        @media (max-width: 600px) {
+            .meni-item {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .cena {
+                margin-top: 8px;
+                align-self: flex-end;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<header class="header">
+    <div class="logo-group">
+        <a href="1.html" class="logo">
+            <img src="PizzaHot.webp" alt="Pizza Hot 7 Logo">
+        </a>
+        <a href="tel:+381655072929" class="header-icon">
+            <img src="telefon.png" alt="Pozovi" title="Pozovi 065 5072 929">
+        </a>
+        <a href="https://wolt.com/sr/srb/belgrade/restaurant/pizza-hot-7-zemun" target="_blank" class="header-icon">
+            <img src="wolt.jpg" alt="Wolt" title="Poruči preko Wolt-a">
+        </a>
+    </div>
+
+    <nav class="nav">
+        <ul>
+            <li><a href="meni.html">Meni</a></li>
+            <li><a href="onama.html">O nama</a></li>
+            <li><a href="dostava.html">Dostava</a></li>
+            <li><a href="lokacija.html">Lokacija</a></li>
+            <li><a href="galerija.html">Galerija</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="meni-container">
+    <h1>Naš meni</h1>
+
+    <!-- PICE 26 -->
+    <div class="meni-section">
+        <h2>Pice 26cm</h2>
+
+        <div class="meni-item">
+            <div class="meni-left">
+                <h3>Margherita</h3>
+                <p>paradajz sos, mocarela, bosiljak</p>
+            </div>
+            <div class="cena">390 RSD</div>
+        </div>
+
+        <div class="meni-item">
+            <div class="meni-left">
+                <h3>Vesuvio</h3>
+                <p>paradajz sos, mocarela, šunka</p>
+            </div>
+            <div class="cena">450 RSD</div>
+        </div>
+    </div>
+
+    <!-- PICE 32 -->
+    <div class="meni-section">
+        <h2>Pice 32cm</h2>
+
+        <div class="meni-item">
+            <div class="meni-left">
+                <h3>Funghi</h3>
+                <p>paradajz sos, mocarela, pečurke</p>
+            </div>
+            <div class="cena">590 RSD</div>
+        </div>
+
+        <div class="meni-item">
+            <div class="meni-left">
+                <h3>Capricciosa</h3>
+                <p>paradajz sos, mocarela, šunka, pečurke</p>
+            </div>
+            <div class="cena">650 RSD</div>
+        </div>
+    </div>
+
+    <!-- PICE 42 -->
+    <div class="meni-section">
+        <h2>Pice 42cm</h2>
+
+        <div class="meni-item">
+            <div class="meni-left">
+                <h3>Sicilia</h3>
+                <p>paradajz sos, mocarela, sir, masline, origano</p>
+            </div>
+            <div class="cena">1190 RSD</div>
+        </div>
+    </div>
+
+    <!-- SENDVIČI I PASTE -->
+    <div class="meni-section">
+        <h2>Sendviči i paste</h2>
+
+        <div class="meni-item">
+            <div class="meni-left">
+                <h3>Sendvič Šunka i Sir</h3>
+                <p>šunka, sir, povrće, hleb</p>
+            </div>
+            <div class="cena">350 RSD</div>
+        </div>
+
+        <div class="meni-item">
+            <div class="meni-left">
+                <h3>Pasta Carbonara</h3>
+                <p>testenina, slanina, pavlaka, jaje, parmezan</p>
+            </div>
+            <div class="cena">690 RSD</div>
+        </div>
+    </div>
+
+    <!-- SLATKE PICE -->
+    <div class="meni-section">
+        <h2>Slatke pice</h2>
+
+        <div class="meni-item">
+            <div class="meni-left">
+                <h3>Nutella Banana</h3>
+                <p>Nutella, banana, šećer u prahu</p>
+            </div>
+            <div class="cena">650 RSD</div>
+        </div>
+
+        <div class="meni-item">
+            <div class="meni-left">
+                <h3>Nutella Lešnik</h3>
+                <p>Nutella, lešnik, šećer u prahu</p>
+            </div>
+            <div class="cena">690 RSD</div>
+        </div>
+    </div>
+
+    <!-- PIĆA -->
+    <div class="meni-section">
+        <h2>Pića</h2>
+
+        <div class="meni-item">
+            <div class="meni-left">
+                <h3>Koka Kola</h3>
+                
+            </div>
+            <div class="cena">150 RSD</div>
+        </div>
+
+        <div class="meni-item">
+            <div class="meni-left">
+                <h3>Fanta</h3>
+               
+            </div>
+            <div class="cena">150 RSD</div>
+        </div>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>Pizza Hot 7</h3>
+            <p>Najbolja pica u Zemunu – sveže, ukusno, brzo.</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Kontakt</h4>
+            <p><strong>Telefon:</strong> <a href="tel:+381655072929">065 5072 929</a></p>
+            <p><strong>Adresa:</strong> Upiši adresu ovde</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Radno vreme</h4>
+            <p>Ponedeljak – Subota</p>
+            <p>8:00 – 23:00</p>
+            <p>Nedelja</p>
+            <p>13:00 – 22:00</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Pratite nas</h4>
+            <p><a href="https://www.instagram.com/spizzahot/" target="_blank">Instagram</a></p>
+            <p><a href="https://facebook.com/" target="_blank">Facebook</a></p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        © 2025 Pizza Hot 7 | Sva prava zadržana
+    </div>
+</footer>
+
+</body>
+</html>

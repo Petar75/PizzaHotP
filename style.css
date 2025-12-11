@@ -1,0 +1,276 @@
+/* Osnovni stilovi */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif; 
+
+   
+    background: url('pozadinska.avif') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff; /* da tekst bude vidljiv preko slike */
+    margin: 0;
+    padding: 0;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #d62828;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo img {
+    height: 60px;
+}
+
+.nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    opacity: 0.7;
+}
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+.nav ul li a {
+    transition: 0.3s;
+}
+.nav ul li a:hover {
+    color: #1dbb00; /* zelena boja */
+    text-shadow: 1px 1px #000;
+}
+
+
+/* HERO sekcija */
+.hero {
+    background: url('images/hero.jpg') center/cover no-repeat;
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 900;
+    text-shadow: 2px 2px 6px #000;
+}
+
+.hero p {
+    font-size: 22px;
+    margin: 10px 0 20px;
+    text-shadow: 2px 2px 6px #000;
+}
+.hero {
+    position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.35);
+    z-index: 1;
+}
+
+
+
+
+
+
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background: #f77f00;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ff9e34;
+}
+
+/* PONUDA */
+.ponuda {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.ponuda h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.item {
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+    color: #000;
+}
+
+.item:hover {
+    transform: scale(1.05);
+}
+.item img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.item img:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+
+.item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.item h3 {
+    padding: 15px;
+    font-size: 22px;
+}
+
+/* FOOTER */
+.footer {
+    background: #d62828;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 18px;
+}
+.background {
+    background: url('pozadinska.avif') no-repeat center center fixed;
+    background-size: cover;
+}
+.logo-group {
+    display: flex;
+    align-items: center;
+    gap: 18px; /* razmak između logoa i ikonica */
+}
+
+.logo-group img {
+    height: 60px;
+}
+
+.header-icon img {
+    height: 32px;
+    width: 32px;
+    cursor: pointer;
+    transition: 0.2s;
+    border-radius: 6px;
+}
+
+.header-icon img:hover {
+    transform: scale(1.12);
+    opacity: 0.85;
+}
+/* GRADIENT ZA FOOTER I DONJI DEO STRANICE */
+.footer {
+    background: linear-gradient(to top, #ff3c3c, #330000);
+    color: #fff;
+    padding: 40px 20px;
+    font-family: 'Arial', sans-serif;
+}
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9em;
+    color: #fff;
+}
+
+
+
+
+
+
+
+
+/* ----- MOBILNA VERZIJA ----- */
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 0;
+        text-align: center;
+    }
+
+    .logo-group {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .logo-group img {
+        height: 55px;
+    }
+
+    .header-icon img {
+        height: 30px;
+        width: 30px;
+    }
+
+    /* Navigacija ispod, lepo centrirana */
+    .nav ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 12px;
+        justify-content: center;
+    }
+
+    .nav ul li a {
+        font-size: 18px;
+        padding: 6px 10px;
+    }
+}
+

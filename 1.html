@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="sr">
+    <style>
+    /* Fade-in za celu stranu */
+    body {
+        opacity: 0;
+        animation: fadein 1.2s ease-out forwards;
+    }
+
+    @keyframes fadein {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+
+    /* Fade-in samo za naslov DOBRODOSLI */
+    .hero h1 {
+        opacity: 0;
+        transform: translateY(20px);
+        animation: fadeTitle 1.2s ease-out 0.4s forwards;
+    }
+
+    @keyframes fadeTitle {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
+
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+
+    
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- SEO META TAGS -->
+<meta name="description" content="Pizza Hot 7 – najbolja pica u Zemunu! Brza dostava, sveže sastojke, veliki izbor pica, sendviča i specijaliteta. Najbolja pica u kraju!" />
+<meta name="keywords" content="pizza hot, pizza hot 7, pica zemun, najbolja pica zemun, dostava pice zemun, pizzeria zemun, pizza delivery zemun, pica dostava" />
+<meta name="author" content="Pizza Hot 7" />
+
+
+<!-- OPEN GRAPH ZA DRUŠTVENE MREŽE -->
+<meta property="og:title" content="Pizza Hot 7 – Najbolja pica u Zemunu" />
+<meta property="og:description" content="Brza dostava, sveže pice i vrhunski kvalitet. Pogledaj naš meni i naruči odmah!" />
+<meta property="og:image" content="PizzaHot.webp" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="sr_RS" />
+    <title>Pizza Hot 7</title>
+   
+
+    <link rel="stylesheet" href="style.css" />
+
+
+
+</head>
+<body>
+    <div class="background">
+     <header class="header">
+    <div class="logo-group">
+
+        <!-- LOGO – vodi na glavnu stranu -->
+        <a href="1.html" class="logo">
+            <img src="PizzaHot.webp" alt="Pizza Hot 7 Logo">
+        </a>
+
+        <!-- IKONICA TELEFON – klik otvara phone dialer -->
+        <a href="tel:+381655072929" class="header-icon">
+            <img src="telefon.png" alt="Pozovi" title="Pozovi 065 5072 929">
+        </a>
+
+        <!-- IKONICA WOLT – vodi na Wolt stranicu -->
+        <a href="https://wolt.com/sr/srb/belgrade/restaurant/pizza-hot-7-zemun"
+           target="_blank"
+           class="header-icon">
+            <img src="wolt.jpg" alt="Wolt" title="Poruči preko Wolt-a">
+        </a>
+
+    </div>
+
+    <nav class="nav">
+        <ul>
+            <li><a href="meni.html">Meni</a></li>
+            <li><a href="onama.html">O nama</a></li>
+            <li><a href="dostava.html">Dostava</a></li>
+            <li><a href="lokacija.html">Lokacija</a></li>
+              <li><a href="galerija.html">Galerija</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+        <section class="hero">
+            <h1>Dobrodošli u Pizza Hot 7</h1>
+            <p>Najsvežije i najsočnije pice u gradu!</p>
+            <a href="meni.html" class="btn">Pogledaj meni</a>
+        </section>
+
+        <section class="ponuda">
+            <h2>Naša ponuda</h2>
+            <div class="grid">
+                <div class="item">
+                    <img src="Kapricoza.avif" alt="Pizza 1" />
+                    <h3>Capricciosa</h3>
+                </div>
+                <div class="item">
+                    <img src="vezuvio.avif" alt="Pizza 2" />
+                    <h3>Vesuvio</h3>
+                </div>
+                <div class="item">
+                    <img src="HOT.avif" alt="Pizza 3" />
+                    <h3>Hot Special</h3>
+                </div>
+                 <div class="item">
+                    <img src="vezuvio.avif" alt="Pizza 2" />
+                    <h3>Vesuvio</h3>
+                </div>
+            </div>
+        </section>
+
+       <footer class="footer">
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>Pizza Hot 7</h3>
+            <p>Najbolja pica u Zemunu – sveže, ukusno, brzo.</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Kontakt</h4>
+            <p><strong>Telefon:</strong> <a href="tel:+381655072929">065 5072 929</a></p>
+            <p><strong>Adresa:</strong> <a href="https://maps.app.goo.gl/P9qv6CYC4yTp3zDm9">Prvomajska 8a</a></p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Radno vreme</h4>
+            <p>Ponedeljak – Subota</p>
+            <p>8:00 – 23:00</p>
+            <p>Nedelja</p>
+            <p>13:00 – 22:00</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Pratite nas</h4>
+            <p><a href="https://instagram.com/" target="_blank">Instagram</a></p>
+            <p><a href="https://facebook.com/" target="_blank">Facebook</a></p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        © 2025 Pizza Hot 7 | Sva prava zadržana
+    </div>
+</footer>
+    </div>
+</body>
+</html>
